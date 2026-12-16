@@ -51,6 +51,7 @@ Codex 可显式使用 `$skill-name`，Claude Code 可用 `/opening-hook` 或直�
 ```bash
 python3 scripts/read_methods.py 4 --common
 python3 scripts/read_methods.py --verify
+python3 -B -m unittest discover -s tests -v
 ```
 
 ## 验证与版本
@@ -58,3 +59,5 @@ python3 scripts/read_methods.py --verify
 本次独立使用适配的范围和结果见 [发布验证](docs/portability-validation.md)。原 [上传快照](docs/upload-snapshot.json) 记录第一次导入的来源指纹；它是历史记录，不声称当前修改版仍逐字一致。
 
 文件完整性、脚本测试、合成任务试用和真实用户效果是不同层级；本仓库不以静态检查代替写作质量或平台表现验证。
+
+本轮 [读取脚本测试](tests/test_read_methods.py) 改前有失败项，改后全部通过。首句的承诺能否在正文中兑现，可用 [固定输入](examples/opening-regression.md) 复核，并对照 [同题改前改后演练](examples/opening-regression-results.md)；演练不是独立模型测试。

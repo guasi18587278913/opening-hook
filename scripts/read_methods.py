@@ -13,7 +13,7 @@ SNAPSHOT = ROOT / "references" / "wiki-opening-hook.md"
 MANIFEST = ROOT / "references" / "source-manifest.json"
 NOTICE = (
     "以下为 Wiki 教学资料原文。例句中的事实属于原案例，不可移植成当前稿件事实。\n"
-    "流程以当前用户要求、creation_teacher 和 SKILL.md 为准；原文的情境建议须判断适用。\n"
+    "流程以当前用户要求和 SKILL.md 为准；原文的情境建议须判断适用。\n"
 )
 
 
